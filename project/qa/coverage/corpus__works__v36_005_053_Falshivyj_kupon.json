@@ -1,0 +1,25 @@
+{
+  "batch": "R004",
+  "unit": "R004.02",
+  "source_path": "corpus/works/v36_005_053_Falshivyj_kupon.md",
+  "source_sha256": "bd85c3ffea466e85b88b82db6562aaa1b5fed4602da60673c42e4f823fec4835",
+  "coverage_method": "exhaustive_source_to_target_pass",
+  "every_substantive_source_passage_checked": true,
+  "reverse_target_to_source_scan": true,
+  "known_omissions": [],
+  "known_unsupported_additions": [],
+  "names_numbers_dates_checked": true,
+  "structure_checked": true,
+  "source_suspected": false,
+  "ambiguities_or_notes": [
+    "Verificarea și revizuirea textului românesc publicat pe christisinourhearts.com (forged-coupon/romanian.html): fiecare paragraf rusesc a fost aliniat cu paragrafele site-ului și verificat dinspre sursă; textul site-ului a servit ca ciornă și a fost corectat oriunde se abătea de la rusă. Engleza a fost folosită doar ca aliniere de control (D0002).",
+    "Aliniere mecanică: 49/49 marcaje de pagină în aceeași ordine și pe aceleași paragrafe; titlu, două titluri de parte, 23 + 20 de capitole; 565/565 paragrafe ale sursei; notele [^1]–[^4] la aceleași locuri, cu traducerile ediției redate în română.",
+    "Textul site-ului fusese deteriorat de o conversie automată la perfectul compus care a transformat și infinitive și substantive în participii («nu a putut a dormit», «de a luptat împotriva», «romane a scris de autori», «nu-i a fost milă», «i-o a adus», «erau și a mai limpezit», «îi a fost mai ușor»); toate au fost corectate, iar cîteva forme de perfect simplu rămase («rămaseră», «îi înjură», «îl înrăiră», «Nu avu») au fost aduse la perfectul compus (D0004).",
+    "Circa 490 de corecturi clasate drept defecte grave în trecerea de revizie (omisiuni, adaosuri, sensuri greșite sau inversate, vorbitori greșiți, gramatică stricată). Exemple: I cap. VI șmecheria lui Ivan Mironov cu stînjenul de lemne pierdută și «отдал за свою цену» redat invers; I cap. XII «недоброжелательство к себе отца» întors invers; I cap. XVI «как это всегда бывает» stricat de conversie în «cum s-a întîmplat adesea»; I cap. XXIII strigătul Mariei Semionovna și «Разговаривать с вами» lipsă; II cap. I «Не надивлюсь на него» redat «Nu mă mai mir de el»; II cap. II tentativa de sinucidere redusă și inventată («A hotărît să se omoare»); II cap. III raționamentul lui Stepan despre Evanghelie tăiat; II cap. VI o replică a lui Mahin înlocuită cu narațiune inventată; II cap. XI telegrama: «asesor colegial», nu «consilier colegial»; II cap. XV «Как где? А Бог?» redat «La Dumnezeu.».",
+    "Decizia lui Andrei (26 oct. 2026): купон = «cupon» peste tot (site-ul avea «hîrtie de valoare»); titlul «Cuponul fals». Termeni ținuți constant: становой = «comisar (de poliție)» (ca în NAMES.md); сотский / десятский = «sotski» / «desiatski»; земский начальник = «șef de zemstvă»; царь = «țar», государь = «suveran»; смотритель = «director»; каторжник = «ocnaș»; архиерей = «arhiereu»; поп = «popă»; черные (vedeniile) = «cei negri»; «Разве можно?» = «Se poate așa ceva?».",
+    "Un audit în sesiuni noi (patru subagenți, același model) a găsit 7 defecte grave (gramatică: «i-a lămurit» ×2, «chiar de comisarul», «de ceea ce îl atrăgea inima», «oricît de cu lacrimi»; sens: «din nenorocire»; leitmotivul «Se poate așa ceva?» în II cap. II) și circa 40 de observații; toate au fost aplicate.",
+    "Ortografie: î în interiorul cuvintelor, ca pe pagina site-ului (D0010); harta de pronunție a site-ului redă formele cu â numai la citirea cu voce tare.",
+    "Proces: același model a revizuit textul, apoi subagenți în sesiuni noi l-au auditat; nu este o verificare umană. Se recomandă o lectură a unui vorbitor nativ de română care citește rusa."
+  ],
+  "result": "PASS"
+}

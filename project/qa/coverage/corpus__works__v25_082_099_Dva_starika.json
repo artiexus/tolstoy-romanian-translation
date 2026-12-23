@@ -1,0 +1,23 @@
+{
+  "batch": "R004",
+  "unit": "R004.01",
+  "source_path": "corpus/works/v25_082_099_Dva_starika.md",
+  "source_sha256": "ab0e08d0ae0599733db3e61c5db62b19bf30fbbc411d9052afb066355e3d9b2a",
+  "coverage_method": "exhaustive_source_to_target_pass",
+  "every_substantive_source_passage_checked": true,
+  "reverse_target_to_source_scan": true,
+  "known_omissions": [],
+  "known_unsupported_additions": [],
+  "names_numbers_dates_checked": true,
+  "structure_checked": true,
+  "source_suspected": false,
+  "ambiguities_or_notes": [
+    "Verificarea și revizuirea textului românesc publicat pe christisinourhearts.com: fiecare paragraf rusesc a fost aliniat cu paragrafele site-ului și verificat dinspre sursă; textul site-ului a servit ca ciornă și a fost corectat oriunde se abătea de la rusă. Engleza a fost folosită doar ca aliniere de control (D0002).",
+    "Aliniere mecanică: 18/18 marcaje de pagină în aceeași ordine și pe aceleași paragrafe; titlu, cinci versete de motto, douăsprezece capitole; 151/151 paragrafe ale sursei. Site-ul împarte dialogul în paragrafe de afișare cu numele vorbitorului; depozitul păstrează paragrafele rusești.",
+    "Defecte grave corectate în textul site-ului: IV «Нема чого й взяти» fusese «N-avem nici cu ce s-o aducem» (acum «N-ai ce lua de aici»); IV «a zis ea în ucraineană» (adaos) și «noi murim aici» (adaos); III «nu-i mai puteau hrăni» (rusa: au încetat să-i hrănească) și «nu-i place de străini» (adaos); IV «Sunt și eu robul» («și eu» adăugat); V «mîncat sau vîndut» (adaos); VI visul: fetița ținea obiala; VII «Ierusalim» adăugat de două ori; VIII călugărul i-a «spălat» lui Efim picioarele (rusa: șters), «să-și jertfească fiul lui Dumnezeu» (ambiguu; acum «să-și înjunghie fiul pentru Dumnezeu»); XI «pe a lui sigur a primit-o Domnul» (rusa: pe el l-a primit); XII ultima frază: оброк era «datoria», acum «făgăduința», ca în cap. I și VII.",
+    "Un audit de control într-o sesiune nouă (același model) a găsit două defecte grave în ciorna revizuită («locul sfînt» adăugat în II; «astă-vară» pentru летось în XI) și circa douăzeci de observații de gramatică și idiom; toate cele grave și majoritatea celorlalte au fost aplicate.",
+    "Ortografie: î în interiorul cuvintelor, ca pe pagina site-ului (D0010); harta de pronunție a site-ului redă formele cu â numai la citirea cu voce tare.",
+    "Proces: același model a revizuit textul într-un singur context de lucru, apoi un subagent într-o sesiune nouă l-a auditat; nu este o verificare umană. Se recomandă o lectură a unui vorbitor nativ de română care citește rusa."
+  ],
+  "result": "PASS"
+}
